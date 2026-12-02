@@ -1,4 +1,4 @@
-olítica de Privacidad — Interpretando, ando.
+Política de Privacidad — Interpretando, ando.
 Última actualización: 1 de diciembre de 2026
 
 1. Alcance y naturaleza de la aplicación
