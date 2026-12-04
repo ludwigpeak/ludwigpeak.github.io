@@ -1,43 +1,26 @@
-g# interpretandoando
-repositorio de la app interpretando, ando.
-# Interpretando, ando.
+# INTERPRETANDO, ANDO.
 
-Aplicación local de registro de tiempo e ingresos estimados para intérpretes, construida en Flutter con integración nativa para Android y iOS.
+Tu tiempo de trabajo y tus ingresos estimados, con claridad.
 
-## Características principales
+## Qué puedes hacer
 
-- **Cronómetro de jornada y llamada:** Seguimiento en vivo (`draft` con estado `active`), pausas/descansos y captura manual o en revisión antes de guardar.
-- **Reloj en barra de notificaciones (Android):** Canal nativo (`mx.interpretes/storage` -> `setTimerBar`) que activa una notificación persistente con cronómetro nativo mientras el timer está activo y la retira al pausar, finalizar o cerrar.
-- **Divisas y FX:** Moneda base en **USD** con conversión dinámica hacia monedas seleccionadas por el usuario (`MXN`, `COP`, `UYU`, `GTQ`, `CLP`, `PEN`, `ARS`, `BRL`, `CRC`, `DOP`, `BOB`, `PYG`, `HNL`, `NIO`), soporte de cotización manual o consulta externa y exportación CSV con snapshot.
-- **Compras dentro de la app (`in_app_purchase`):** Producto no consumible `remove_ads` (`Quitar anuncios` y `Restaurar compra`) para deshabilitar banner e intersticiales (`adsRemoved`).
-- **Almacenamiento y respaldos:** Base local privada (`PrivateDatabase`) y respaldo/restauración portátil (`PortableBackup`, `seal` / `open` / `export` / `import` / `checkpoint` / `erase`).
-Politica de privacidad : https://ludwigpeak.github.io/PoliticaDePrivacidad.md
-NOVEDADES 0.2.1 R0
-Versión, ícono y empaquetado
-Se actualizó la numeración de la versión para preparar el lanzamiento en la tienda de aplicaciones sin conflictos con entregas anteriores.
+- Registrar jornadas, descansos y llamadas, o ingresar tiempo manualmente.
+- Ver tiempo e ingresos del día y metas por periodo.
+- Seguir dos anillos de actividad: ingresos del periodo y ritmo diario.
+- Elegir Atardecer, Laguna, Claro y Oscuro con efecto Liquid Glass.
+- Consultar una referencia USD/divisa o capturar tu cambio manual.
+- Conservar respaldos exportados y consultar el historial.
 
-Se generó el ícono de la aplicación en distintos tamaños y capas a partir de la imagen base para que se vea correctamente en la pantalla y el menú de la tableta.
+Android: versión **0.2.1**, código **6**. Distribución en pruebas cerradas de Google Play. iOS pendiente de validación en Mac.
 
-Se completó la compilación de publicación y se verificó la instalación y el funcionamiento en la tableta.
+La versión gratuita incluye AdMob y una compra opcional para quitar anuncios, gestionada por Google Play. Los importes son estimaciones: la app no presta servicios bancarios, fiscales o contables.
 
-Apariencia, comodidad visual y fluidez
-Se renovó el estilo visual con un degradado suave desde el centro hacia los bordes y tarjetas translúcidas con efecto de vidrio y borde sutil.
+## Privacidad y soporte
 
-Se quitó la barra de título superior de la pantalla principal y se mejoró la barra inferior para que el indicador se desplace con suavidad y resalte la sección activa con un contorno naranja.
+[Política de privacidad](https://ludwigpeak.github.io/PoliticaDePrivacidad.html) · [Versión Markdown](https://ludwigpeak.github.io/PoliticaDePrivacidad.md)
 
-Se redujo el efecto de desenfoque y sombra en las tarjetas y se limitaron las actualizaciones de pantalla cuando el cronómetro no está en marcha, haciendo que la aplicación se sienta más ágil y sin tirones.
+Responsable: Luis Alberto Rosillo Garcia. Soporte: **albertorosillo93@gmail.com**.
 
-Se eliminó un destello rojo breve que aparecía al guardar registros.
+Los registros se guardan en el dispositivo. El archivo local Android no tiene cifrado adicional de app; los respaldos nuevos exportados sí usan contraseña. Anuncios, compras y divisas se comunican con sus proveedores según la política.
 
-Se corrigieron símbolos dañados y se recuperaron las tildes y letras en español en toda la aplicación.
-
-Se cuidó que los textos y botones se acomoden bien en pantallas pequeñas, horizontales o con letras más grandes.
-
-Perfil, horarios, monedas y avisos
-Se corrigió el guardado de los datos del perfil (frecuencia de pago, días laborales, metas mensuales, días de cobro y horarios habituales) conservando compatibilidad con configuraciones previas.
-
-Se mejoró el manejo de zonas horarias, el formato de horas y fechas, y el control del reloj para detectar cambios bruscos en la hora del dispositivo.
-
-Se perfeccionó el cálculo y la consulta de tipos de cambio desde dólares hacia la moneda elegida, conservando el último valor disponible sin conexión, avisando ante cambios bruscos y guardando el dato de referencia al exportar reportes.
-
-Se incorporó un cronómetro visible en la barra de notificaciones mientras se registra tiempo y se ajustó la opción para quitar anuncios o restaurar la compra.
+Esta web contiene información pública y app-ads.txt. El código de la app se conserva en un repositorio privado.
