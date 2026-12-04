@@ -2,13 +2,13 @@
 
 Última actualización: **4 de diciembre de 2026**. Aplicación Android: com.interpretandoando.app.
 
-## Responsable y contacto
+## Creado por ludwigpeak
 
-Luis Alberto Rosillo Garcia. Consultas sobre privacidad: **albertorosillo93@gmail.com**.
+Soporte y consultas sobre privacidad: **albertorosillo93@gmail.com**.
 
 ## Datos de trabajo y almacenamiento
 
-La app registra jornadas, descansos, llamadas medidas por el usuario, empleadores, tarifas, ingresos estimados y metas. También conserva borradores, estados y marcas de tiempo del timer, referencias de cambio, temas y progreso de la guía. La función de llamadas mide tiempo: no graba conversaciones ni accede al historial telefónico.
+La app registra jornadas, descansos, llamadas medidas por el usuario, empleadores, tarifas, ingresos estimados y metas. También conserva borradores, estados y marcas de tiempo del timer, referencias de cambio, temas, tamaño de letra, idioma, progreso de la guía y avisos de aliento ya mostrados. La función de llamadas mide tiempo: no graba conversaciones ni accede al historial telefónico.
 
 Estos registros se guardan en el dispositivo. La app no exige una cuenta propia ni opera un servidor de sincronización de los registros laborales. En Android se usan archivos en el espacio privado de la aplicación, protegido por los controles del sistema operativo; **no se aplica una capa adicional de cifrado a esos archivos locales**. Protege el acceso a tu dispositivo. No ingreses información clínica ni datos confidenciales de pacientes o terceros.
 
@@ -28,7 +28,7 @@ La compra opcional para quitar anuncios y su restauración se gestionan mediante
 
 ## Consulta de divisas
 
-La consulta automática se conecta por HTTPS a Frankfurter para solicitar USD/divisa, con referencias BCE cuando están disponibles. No envía empleadores, jornadas, tarifas ni ingresos como parte de esa consulta. El proveedor recibe información técnica de conexión, incluida la IP. Puedes introducir un cambio manual. Los importes son referenciales: no son nómina oficial ni servicios bancarios, fiscales o contables, y la tasa puede ser anterior al día de consulta.
+La consulta automática se conecta por HTTPS a Frankfurter para solicitar USD/MXN, con referencias BCE cuando están disponibles. No envía empleadores, jornadas, tarifas ni ingresos como parte de esa consulta. El proveedor recibe información técnica de conexión, incluida la IP. Puedes introducir un cambio manual. Los importes son referenciales: no son nómina oficial ni servicios bancarios, fiscales o contables, y la tasa puede ser anterior al día de consulta.
 
 ## Permisos
 
@@ -42,4 +42,8 @@ Si nos escribes, recibiremos tu dirección y el contenido del correo para atende
 
 ## Alcance y cambios
 
-Esta política describe Android y los servicios identificados; no certifica una versión iOS aún no publicada ni probada. Los cambios se indicarán mediante su fecha. [Política pública](https://ludwigpeak.github.io/PoliticaDePrivacidad.html).
+Esta política describe Android y los servicios identificados. Los cambios se indicarán mediante su fecha. [Política pública](https://ludwigpeak.github.io/PoliticaDePrivacidad.html).
+
+## Aviso sobre estimaciones y pagos
+
+INTERPRETANDO, ANDO. es una herramienta de registro personal. No es una app financiera ni ofrece servicios bancarios, contables, fiscales o de nómina. Los tiempos, ingresos, metas y conversiones son aproximaciones basadas en tus datos y en referencias disponibles; pueden diferir de tu contrato y del cálculo del empleador. La app no realiza pagos, no determina el tiempo reconocido por el empleador y no garantiza ni asume responsabilidad por el pago del tiempo trabajado. Verifica los registros y cualquier diferencia con tu empleador. Este aviso no limita los derechos que te correspondan conforme a la ley.
